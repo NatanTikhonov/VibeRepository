@@ -1,0 +1,4 @@
+# данные PostgreSQL из контейнеров, в git не нужны
+pgdata_student/
+pgdata_testdb/
+__pycache__/
