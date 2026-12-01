@@ -1,4 +1,4 @@
-user@mac ~/VibeRepository % cd "~/VibeRepository"
+user@mac ~/VibeRepository % cd ~/VibeRepository
 
 user@mac ~/VibeRepository % ls -la
 total 8
